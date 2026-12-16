@@ -1,0 +1,211 @@
+<resources>
+    <string name="app_name">Sniper Entry</string>
+    <string name="brand_wordmark">SNIPER ENTRY</string>
+    <string name="brand_subtitle">MULTI-ASSET TERMINAL</string>
+    <string name="instrument_pair">XAU/USD</string>
+    <string name="instrument_name">Gold Spot · US Dollar</string>
+    <string name="unit_troy_oz">USD / troy oz</string>
+    <string name="instrument_btc_pair">BTC/USD</string>
+    <string name="instrument_btc_name">Bitcoin · US Dollar</string>
+    <string name="unit_btc">USD / BTC</string>
+    <string name="asset_short_gold">GOLD</string>
+    <string name="asset_short_btc">BTC</string>
+    <string name="source_attribution">Data by XAUS API &amp; Market FX Feed · Indicative quotes</string>
+    <string name="disclaimer_technical">Technical signals are calculated deterministically from live market OHLC candles and are not financial advice.</string>
+
+    <!-- Actions & content descriptions -->
+    <string name="cd_brand_logo">Sniper Entry gold emblem</string>
+    <string name="cd_refresh">Refresh live gold price and chart</string>
+    <string name="cd_toggle_auto_refresh">Toggle automatic price and chart updates</string>
+    <string name="cd_toggle_theme">Switch between dark and light theme</string>
+    <string name="cd_zoom_in">Zoom in candlestick chart</string>
+    <string name="cd_zoom_out">Zoom out candlestick chart</string>
+    <string name="cd_reset_chart">Reset chart zoom and jump to latest candle</string>
+    <string name="cd_toggle_crosshair">Toggle crosshair inspection mode</string>
+    <string name="cd_expand_indicators">Expand or collapse technical indicators breakdown</string>
+    <string name="cd_close_crosshair">Clear crosshair selection</string>
+    <string name="cd_fullscreen_chart">Toggle expanded chart height</string>
+
+    <!-- Status & Live badges -->
+    <string name="status_live">LIVE</string>
+    <string name="status_auto_paused">PAUSED</string>
+    <string name="status_stale">STALE</string>
+    <string name="status_cached">CACHED</string>
+    <string name="status_offline">OFFLINE</string>
+    <string name="status_updating">Updating…</string>
+    <string name="label_retry">Retry</string>
+    <string name="label_refresh">Refresh</string>
+    <string name="label_latest">Latest</string>
+    <string name="label_crosshair_hint">Drag to pan · Pinch to zoom · Hold for crosshair</string>
+    <string name="label_crosshair_active">Crosshair locked · Drag across candles · Tap X to clear</string>
+
+    <!-- Sections -->
+    <string name="section_performance">Performance</string>
+    <string name="section_technical_summary">Technical Summary</string>
+    <string name="section_market_ranges">Price Ranges</string>
+    <string name="section_gold_metrics">Bullion &amp; Cross Metrics</string>
+    <string name="section_btc_metrics">Bitcoin &amp; Gold Cross Metrics</string>
+    <string name="section_fx_metrics">Forex Pair &amp; Cross Rates</string>
+    <string name="section_moving_averages">Moving Averages</string>
+    <string name="section_oscillators">Oscillators</string>
+    <string name="section_chart_overlays">Overlays</string>
+
+    <!-- Tabs / Mobile & Adaptive views -->
+    <string name="tab_overview">Chart</string>
+    <string name="tab_technicals">Signals</string>
+    <string name="tab_risk">Risk</string>
+    <string name="tab_markets">Stats</string>
+    <string name="tab_auto_trade">Auto</string>
+
+    <!-- Auto Trading & MT4/MT5 -->
+    <string name="section_auto_trade">MT4 &amp; MT5 Auto Trading</string>
+    <string name="auto_trade_subtitle">Cloud Account · Synced to your registered profile</string>
+    <string name="label_add_broker_account">Connect MT4 / MT5</string>
+    <string name="label_emergency_close_all">EMERGENCY CLOSE ALL</string>
+    <string name="label_queue_signal_ea">Queue Live Signal to EA</string>
+    <string name="label_save_protection">Save Risk &amp; Trailing Rules</string>
+    <string name="label_ea_files_token">EA Files &amp; Token</string>
+    <string name="label_disconnect">Disconnect</string>
+    <string name="label_reconnect">Reconnect</string>
+    <string name="label_demo_mode">DEMO MODE</string>
+    <string name="label_real_mode">REAL MODE</string>
+    <string name="section_recommended_ib">Recommended IB Brokers</string>
+    <string name="recommended_ib_subtitle">Open an MT4/MT5 account via our official partner links</string>
+    <string name="label_open_ib">Open</string>
+    <string name="recommended_ib_disclaimer">Partner IB referral links. Trading Forex, Gold &amp; CFDs carries risk; always test with DEMO mode first.</string>
+
+    <!-- Performance periods -->
+    <string name="period_day">1 Day</string>
+    <string name="period_week">1 Week</string>
+    <string name="period_month">1 Month</string>
+    <string name="period_ytd">YTD</string>
+    <string name="period_year">1 Year</string>
+
+    <!-- Range labels -->
+    <string name="range_day">Day Range</string>
+    <string name="range_week">Week Range</string>
+    <string name="range_month">Month Range</string>
+    <string name="range_52w">52-Week Range</string>
+
+    <!-- Signals -->
+    <string name="signal_strong_buy">STRONG BUY</string>
+    <string name="signal_buy">BUY</string>
+    <string name="signal_neutral">NEUTRAL</string>
+    <string name="signal_sell">SELL</string>
+    <string name="signal_strong_sell">STRONG SELL</string>
+    <string name="signal_unavailable">NO SIGNAL</string>
+    <string name="label_signal_buy_count">Buy</string>
+    <string name="label_signal_neutral_count">Neutral</string>
+    <string name="label_signal_sell_count">Sell</string>
+    <string name="label_view_all_indicators">Show indicator table</string>
+    <string name="label_hide_all_indicators">Hide indicator table</string>
+    <string name="label_col_indicator">Indicator</string>
+    <string name="label_col_value">Value</string>
+    <string name="label_col_action">Action</string>
+
+    <!-- Chart overlays & HUD -->
+    <string name="overlay_ema9">EMA 9</string>
+    <string name="overlay_ema20">EMA 20</string>
+    <string name="overlay_ema50">EMA 50</string>
+    <string name="overlay_volume">VOL</string>
+    <string name="label_resampled_h4">H4 built from real H1 market candles</string>
+    <string name="label_chart_feed_note">OHLC candles: Live Feed · Spot: Real-time</string>
+    <string name="label_spot_basis">Basis</string>
+    <string name="label_per_gram">Per Gram</string>
+    <string name="label_per_kg">Per Kilogram</string>
+    <string name="label_silver_spot">Silver (XAG/USD)</string>
+    <string name="label_gold_silver_ratio">Gold / Silver Ratio</string>
+    <string name="label_xaut">Tether Gold (XAUT)</string>
+    <string name="label_paxg">PAX Gold (PAXG)</string>
+    <string name="label_btc_spot">Bitcoin (BTC/USD)</string>
+    <string name="label_gold_spot">Gold Spot (XAU/USD)</string>
+    <string name="label_gbpusd">GBP / USD</string>
+    <string name="label_gbpjpy">GBP / JPY</string>
+    <string name="label_eurusd">EUR / USD</string>
+    <string name="label_pip_size">1 Pip Size</string>
+    <string name="label_btc_gold">BTC in Gold</string>
+    <string name="label_btc_gold_kg">BTC in Gold (kg)</string>
+    <string name="label_btc_mcap">BTC Market Cap</string>
+    <string name="label_gold_mcap">Gold Market Cap</string>
+    <string name="label_btc_vs_gold_mcap">BTC / Gold Cap</string>
+    <string name="label_btc_gold_parity">BTC at Gold Parity</string>
+    <string name="label_prev_close">Prev. Close</string>
+    <string name="label_chart_last">Chart Last</string>
+    <string name="label_not_available">—</string>
+
+    <!-- Errors & empty states -->
+    <string name="error_no_chart_data">Unable to load %1$s candles</string>
+    <string name="error_no_chart_hint">No cached bars are available for this timeframe yet. Check your internet connection and tap Retry. Fake or placeholder prices are never shown.</string>
+    <string name="error_no_spot_data">Spot quote unavailable</string>
+    <string name="error_rate_limited">XAUS rate limit reached (20/min). Showing real cached data until cooldown finishes.</string>
+    <string name="error_upstream_unavailable">XAUS upstream feed is temporarily unavailable. Waiting for real market quotes.</string>
+    <string name="error_network_cached">Connection issue — displaying last verified cached XAUS market data.</string>
+    <string name="loading_chart">Loading live %1$s candles…</string>
+    <string name="loading_spot">Fetching real spot quote…</string>
+
+    <!-- Risk Management & Position Sizing -->
+    <string name="section_risk_management">Risk &amp; Position Sizer</string>
+    <string name="risk_subtitle">Lose strictly what you plan from any account size</string>
+    <string name="label_account_size">Account Balance (USD)</string>
+    <string name="label_risk_percent">Max Risk %</string>
+    <string name="label_max_loss_budget">Max Loss Budget</string>
+    <string name="label_direction">Trade Side</string>
+    <string name="label_sync_signal">Sync Signal</string>
+    <string name="label_entry_price">Entry Price</string>
+    <string name="label_use_live">Live</string>
+    <string name="label_stop_loss">Stop Loss</string>
+    <string name="label_take_profit">Take Profit</string>
+    <string name="label_leverage">Leverage</string>
+    <string name="label_recommended_lot">Safe Lot Size</string>
+    <string name="label_recommended_btc">Safe Position Size</string>
+    <string name="label_actual_loss">Loss at SL</string>
+    <string name="label_target_profit">Profit at TP</string>
+    <string name="label_notional_value">Position Value</string>
+    <string name="label_required_margin">Required Margin</string>
+    <string name="label_sl_distance">SL Distance</string>
+    <string name="label_risk_reward">Risk : Reward</string>
+    <string name="label_losing_streak_title">Drawdown Survival (Consecutive Losses)</string>
+    <string name="label_losing_streak_subtitle">Remaining balance if you hit Stop Loss multiple times in a row</string>
+    <string name="label_col_streak">Streak</string>
+    <string name="label_col_compounded">Compounded</string>
+    <string name="label_col_fixed">Fixed $</string>
+    <string name="risk_badge_safe">DISCIPLINED</string>
+    <string name="risk_badge_elevated">ELEVATED</string>
+    <string name="risk_badge_high">HIGH RISK</string>
+    <string name="risk_warning_min_lot">Account / SL too small for 0.01 min lot: 0.01 lot risks %1$s (%2$s). Tighten SL or raise account size.</string>
+    <string name="risk_warning_margin">Required margin (%1$s) exceeds your %2$s balance at %3$dx leverage. Raise leverage or widen SL.</string>
+    <string name="risk_warning_direction">For %1$s, Stop Loss must be %2$s Entry and Take Profit %3$s Entry.</string>
+    <string name="risk_prompt_enter_sl">Select an SL preset or enter your Stop Loss price to compute your exact lot size.</string>
+
+    <!-- Subscriptions, NOWPayments, Live Support Chat & Admin -->
+    <string name="label_subscription_trial">7-Day Trial</string>
+    <string name="label_live_chat">Live Chat</string>
+    <string name="label_admin_console">Admin</string>
+    <string name="title_subscription_plans">Subscription &amp; 7-Day Trial</string>
+    <string name="title_nowpayments_checkout">NOWPayments Crypto Checkout</string>
+    <string name="title_live_support_chat">Live Support Chat</string>
+    <string name="title_admin_console">Admin User &amp; Subscription Console</string>
+    <string name="cd_open_subscription">Open subscription plan and NOWPayments checkout</string>
+    <string name="cd_open_live_chat">Open live support chat with Admin</string>
+    <string name="cd_open_admin_console">Open admin user control console</string>
+    <string name="cd_close_sheet">Close panel</string>
+    <string name="cd_send_chat_message">Send message</string>
+    <string name="cd_copy_address">Copy crypto deposit address</string>
+    <string name="msg_trial_expired_gate">Your 7-day trial or subscription has ended. Renew via NOWPayments ($20/month or $40 for 2 months) or message Admin in Live Chat to extend days.</string>
+    <string name="msg_account_suspended_gate">Your account access was suspended by Admin. Message Admin in Live Chat for assistance.</string>
+    <string name="title_register_to_access">Register to Access Sniper Entry</string>
+    <string name="subtitle_register_to_access">Every trader must register with Google before accessing live charts, 4-TF signals, risk sizing, or MT4/MT5 auto-trading.</string>
+    <string name="cta_register_with_google">Register / Sign In with Google</string>
+    <string name="title_complete_registration">Complete Trader Registration</string>
+    <string name="cta_complete_registration">Complete Registration &amp; Start 7-Day Trial</string>
+    <string name="label_test_payment_connection">Test Payment &amp; IPN Connection</string>
+    <string name="cd_services_locked_padlock">Trading services locked behind padlock until subscription payment</string>
+    <string name="title_select_subscription_package">Select Subscription Package ($20/mo · $40/2-mo)</string>
+    <string name="title_admin_login_card">Admin Access Login</string>
+    <string name="subtitle_admin_login_card">Authorized administrators sign in with their verified Google account to open the Admin Console.</string>
+    <string name="cta_admin_google_login">Admin Sign In with Google</string>
+    <string name="tab_register_new">Register</string>
+    <string name="tab_sign_in_existing">Sign In / Admin</string>
+    <string name="cta_submit_register_form">Register &amp; Start 7-Day Trial</string>
+</resources>
+
